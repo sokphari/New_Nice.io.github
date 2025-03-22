@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../public/styl.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body class=" h-auto w-full">
+        <nav class="bg-midcrl-0  w-full h-10 flex justify-center ">
+            <header class="w-[92%]  h-full flex justify-between">
+                <section class="flex h-full w-[5%] items-center">
+                    <div><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" role="img" width="28px" height="28px" fill="none"><path fill="currentColor" fill-rule="evenodd" d="M13.182 3.733c-.012-.039-.012-.039-.012-.072a.966.966 0 01.922-1.007.97.97 0 011.007.922.964.964 0 01-.917 1.007c-.027.004-.062 0-.101 0-.016.004-.04.004-.056.022-.056.084.14.073-.005.44 0 0 0 .038-.012.077-.012.14-.08.562-.096.793.029.04.04.05.029.13a6.003 6.003 0 01-.09.534c-.04.14-.096.174-.147.202-.073.298-.095.545-.281.905-.022.276-.045.35-.106.484-.017.4.01.46-.281 1.101-.08.3-.017.507.05.821.068.321.276.461.298.793.05.771.017 1.305-.163 1.907l.135.348c.18.084.618.326.36.675.343.19.865.394 1.28.781.176.147.35.315.513.5.316.057.276.08.506.231.675.438 1.749 1.304 2.373 1.906.112.067.147.112.236.163.01.023.017.034.01.04-.026.072-.026.072-.06.14.039.04.095.073.134.107.04.005.04-.006.096-.017.079.073.18.135.214.135.106-.022.084-.005.185-.1.029-.035.084 0 .084 0 .04-.04.113-.119.214-.176.079-.045.23-.045.23-.045.052.006.04.051.029.073-.057.023-.18.057-.247.108-.152.14-.276.353-.276.353.299-.033.484.045.719.023.136-.005.237.006.377-.09 0 0 .14-.096.265-.14.118-.05.23-.017.33.062.069.084.119.084 0 .196-.044.045-.1.096-.18.17-.133.123-.313.291-.5.432a3.11 3.11 0 01-.527.315c-.338.23-.26.174-.523.394-.03.022-.124.078-.163.106-.107.062-.135.006-.197-.118 0 0-.028-.045-.08-.14-.05-.107-.09-.23-.072-.23-.062-.007-.331-.344-.331-.41-.063-.013-.304-.26-.31-.31l-.214-.18c-.253.044-.31-.113-.961-.608-.08-.006-.197-.05-.36-.174-.298-.253-1.007-.815-1.124-.883-.13-.067-.281-.134-.383-.214-.146-.022-.218-.05-.298-.067-.08-.022-.14-.057-.326-.079-.303-.045-.618-.18-.911-.337-.14-.073-.264-.107-.382-.169-.27-.124-.506-.236-.686-.28a2.148 2.148 0 01-.568-.226c-.061-.034-.095-.06-.134-.073-.09-.022-.153.006-.192.022-.23.108-.438.203-.636.31-.18.09-.348.186-.528.286a7.971 7.971 0 01-.534.254s-.534.253-.832.348c-.26.197-.787.546-1.107.715-.158.073-.467.252-.608.292-.08.061-.371.258-.596.421-.18.124-.31.231-.31.231-.106.084-.101.13-.28.045a1.491 1.491 0 00-.13.096c-.14.095-.146.073-.202.067-.101.08-.113.04-.197.13-.061.084 0 .061-.118.106-.028.006-.04.04-.057.056-.094.073-.1.293-.325.304-.135.09-.107.203-.197.191 0 .102-.18.23-.214.23-.292.096-.304-.118-.646.035-.045.016-.113.072-.197.084-.152.022-.332-.006-.444-.102a1.93 1.93 0 01-.326-.398c-.051-.13-.017-.208.163-.332.073-.045.084-.079.208-.084.06-.024.045.01.15-.024.064-.016.064-.005.193-.005.028-.017.067-.022.124-.045.1-.034.196-.062.196-.062s.028-.023.124-.01c.078-.035.169-.08.214-.097-.012-.124.005-.124.06-.174.08-.062.09-.05.148-.01.022-.007.039-.013.027-.035-.01-.073-.061-.107-.045-.247-.022-.057-.061-.129-.05-.174.01-.045.028-.069.056-.079.029-.012.045.006.057.022.028.034.05.135.05.135.006.118.04.26.152.18.067-.062.084-.242.214-.203l.096.085c.084-.073.084-.073.14-.107 0 0-.08-.073-.012-.135.045-.039.108-.067.208-.175.276-.292.422-.42.714-.657a6.811 6.811 0 011.699-.939c.146-.174.28-.286.585-.304.377-.606 1.085-1.136 1.248-1.22.134-.23.19-.208.365-.247.135-.107.175-.107.23-.214.063-.23-.112-.86.383-.877.112-.146.078-.112.196-.248a2.19 2.19 0 01-.118-.5c-.005-.016-.196-.157-.13-.332a2.33 2.33 0 01-.268-.432.202.202 0 01-.063-.012c-.022-.005-.055-.005-.09-.005-.078.196-.163.208-.303.253-.26.512-.35.731-1.046 1.142-.28.298-.382.64-.382.634a.46.46 0 00-.012.321c-.045.107-.027.124-.027.124.01.045.056.106.106.112.079.023.169.023.158.118-.011.113-.163.09-.237.073-.275-.05-.185-.23-.365-.174-.141.085-.196.348-.416.31-.028-.023-.017-.074.006-.119.028-.06.084-.118.056-.14-.146.04-.433.123-.433.123-.135.04-.281-.039-.147-.124.063-.022.153-.05.265-.118 0 0 .062-.072-.057-.039a1.144 1.144 0 01-.416.045s-.257-.039-.292-.056c-.028-.022-.061-.107.017-.1a2.71 2.71 0 00.563-.068c.095-.035.28-.14.382-.186 0 0 .113-.157.18-.19.107-.114.19-.18.28-.299.09-.18.192-.46.5-.906a4.16 4.16 0 01.535-.646s.062-.338.343-.573c.063-.14.157-.31.259-.462a1.7 1.7 0 00.106-.168c.09-.13.186-.377.518-.41 0 0 .147-.102.197-.175.084-.073.074-.186.14-.259-.106-.106-.365-.309-.382-.573a.85.85 0 01.265-.692c.196-.185.398-.275.646-.258.309.055.366.157.455.258.09.101.13.04.163.146.259.073.248.045.237.236.045.057.106.108.1.214.085-.175.108-.208.344-.399.062-.157.1-.315.15-.478.052-.146.114-.298.154-.41-.04-.326.06-.377.196-.664-.022-.039-.016-.05-.006-.112.057-.192.136-.433.186-.596 0 0 .017-.063.085-.063.06-.202.157-.579.179-.663.062-.208.029-.287-.01-.41-.012-.04-.006-.09-.03-.136a5.483 5.483 0 01-.19-.41c-.028-.073-.08-.354-.08-.354-.004-.062-.004-.09-.004-.09z" clip-rule="evenodd"></path></svg></div>
+                    <div class="ps-7 w-full h-[50%]"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" role="img" width="28px" height="28px" fill="none"><path fill="currentColor" fill-rule="evenodd" d="M8.045 10.99V7.73L6.19 10.37 3.115 9.35l1.94 2.64-1.905 2.64 3.045-1.005 1.855 2.64v-3.26l3.11-1.02-3.115-.995zm12.84 1.02l-6.82 7.49H8.21l6.825-7.49L8.21 4.5h5.856l6.819 7.51z" clip-rule="evenodd"></path></svg></div>
+                </section><!-- sec img  -->
+                <section class="w-[50%] h-full flex justify-end ">
+                    <ul class="flex justify-evenly items-center text-sm  font-medium capitalize w-[40%] h-[100%]  ">
+                        <li><a href="#">find a store</a></li>
+                        <li><a href="#">|</a></li>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">|</a></li>
+                        <li><a href="#">join us</a></li>
+                        <li><a href="#">|</a></li>
+                        <li><a href="#">sign in</a></li>
+                    </ul>
+                </section><!-- article  -->
+            </header>
+        </nav><!-- father header    -->
+        <header>
+            <nav class="w-full h-16 flex justify-center ">
+              <header class="w-[92%] z-99 bg-white h-full  flex justify-between">
+                <section class="h-full  w-[33.3%] ">
+                    <div class=" h-full w-full flex items-center"> 
+                    <svg aria-hidden="true" class="swoosh-svg" focusable="false" viewBox="0 0 24 24" role="img" width="85px" height="85px" fill="none"><path fill="currentColor" fill-rule="evenodd" d="M21 8.719L7.836 14.303C6.74 14.768 5.818 15 5.075 15c-.836 0-1.445-.295-1.819-.884-.485-.76-.273-1.982.559-3.272.494-.754 1.122-1.446 1.734-2.108-.144.234-1.415 2.349-.025 3.345.275.2.666.298 1.147.298.386 0 .829-.063 1.316-.19L21 8.719z" clip-rule="evenodd"></path></svg> 
+                    </div>
+                </section><!-- img nike  -->
+                <section class="h-full  w-[33.3%]">
+                    <ul class="w-full h-full capitalize font-bold flex justify-around items-center">
+                        <li class="text-md font-medium text-black"> <a href="#">new</a></li>
+                        <li class="text-md font-medium text-black"> <a href="#">men</a></li>
+                        <li class="text-md font-medium text-black"> <a href="#">woman</a></li>
+                        <li class="text-md font-medium text-black"> <a href="#">kids</a></li>
+                        <li class="text-md font-medium text-black"> <a href="#">jordan</a></li>
+                        <li class="text-md font-medium text-black"> <a href="#">sport</a></li>
+                    </ul>
+                </section><!-- menu  -->
+                <section class="h-full flex justify-end w-[33.3%]">
+                    <div class="h-full w-[60%] flex justify-end items-center">
+                    <div class="w-full h-full flex items-center relative">
+                    <div class="absolute top-[18px] left-2"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" role="img" width="28px" height="28px" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M13.962 16.296a6.716 6.716 0 01-3.462.954 6.728 6.728 0 01-4.773-1.977A6.728 6.728 0 013.75 10.5c0-1.864.755-3.551 1.977-4.773A6.728 6.728 0 0110.5 3.75c1.864 0 3.551.755 4.773 1.977A6.728 6.728 0 0117.25 10.5a6.726 6.726 0 01-.921 3.407c-.517.882-.434 1.988.289 2.711l3.853 3.853"></path></svg></div>
+                        <div class=" bg-midcrl-0 h-[57%] rounded-2xl w-[80%] rouded-xl "><button  class="ps-10 py-1 text-xl font-medium text-gray-500" type="button">Search</button></div>
+                    </div>
+                    <div class="flex w-[25%] justify-end h-full">
+                         <div class="flex space-x-4 items-center">
+                            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" role="img" width="28px" height="28px" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M16.794 3.75c1.324 0 2.568.516 3.504 1.451a4.96 4.96 0 010 7.008L12 20.508l-8.299-8.299a4.96 4.96 0 010-7.007A4.923 4.923 0 017.205 3.75c1.324 0 2.568.516 3.504 1.451l.76.76.531.531.53-.531.76-.76a4.926 4.926 0 013.504-1.451"></path></svg>
+                            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" role="img" width="28px" height="28px" fill="none"><path stroke="currentColor" stroke-width="1.5" d="M8.25 8.25V6a2.25 2.25 0 012.25-2.25h3a2.25 2.25 0 110 4.5H3.75v8.25a3.75 3.75 0 003.75 3.75h9a3.75 3.75 0 003.75-3.75V8.25H17.5"></path></svg>
+                        </div>
+                    </div>
+                    </div>
+                     </section><!-- btn  -->
+              </header><!-- paren header  -->
+            </nav>
+        </header>
+    <main class="w-full bg-blue-500 h-screen">  
+        <section class="w-full h-[100%] flex">
+            <div class="w-[50%] h-full"><img class="h-full w-full object-cover" src="https://media2.s-nbcnews.com/i/newscms/2021_13/3460798/210330-lil-nas-x-mschf-satan-shoes-ew-1251p_6773566d79e1a50cebc02e9eb1b68d5d.jpg" alt=""></div>
+            <div class="w-[50%] h-full"><img class="h-full w-full object-cover" src="https://media.npr.org/assets/img/2022/12/05/gettyimages-1438265492-1f1238a1cc4b8bcbe0279270fee67cba61970f15.jpg?s=1100&c=50&f=jpeg" alt=""></div>
+        </section><!-- main put img   -->
+        
+        <section class="h-[278px] w-full">
+                <div data-aos="fade-up"data-aos-anchor-placement="top-bottom">
+                    <div class="w-full h-full bg-white flex-col justify-items-center pt-9">
+                        <p class="capitalize font-bold text-xl">Just in</p>
+                        <h1 class="uppercase text-7xl font-bold font-popin">air max dn8</h1>
+                        <p class="capitalize pt-2 text-lg">exploration 1 of 8:Kobbie mainoo by Gabriel moses</p>
+                        <div class="w-[4.5%] mt-6 h-[18%] rounded-full hover:bg-gray-500 bg-black"><button class="font-medium text-white ps-3 py-2 text-xl" type="button">Shop</button></div>
+                    </div>
+                </div>
+        </section><!-- main article  -->
+        
+        <section class="h-auto w-full">
+            <div class="w-full h-[1170px]">
+                <div class="w-full h-[585px] flex">
+                  <div class="w-[50%] h-full">
+                    <div class="h-full w-full ">
+                        <div class="h-full w-full relative flex justify-end">
+                            <img class="h-full w-full" src="https://static.nike.com/a/images/f_auto/dpr_3.0,cs_srgb/w_363,c_limit/578c6c76-e35c-41d9-80d8-9f2b11f3210f/6-outfit-ideas-for-socks-with-sandals.jpg" alt="">
+                            <figcaption class="absolute h-[25%]  bottom-[50px] w-[92%]">
+                            <p class="text-white text-xl capitalize">Jordan chiles</p>
+                            <h1 class="text-white text-3xl mt-1 capitalize">what's better than A perfect 10?</h1>
+                            <div class="w-[12%] mt-6 rounded-full h-[27%] hover:bg-gray-200 duration-200 bg-white"><button class="text-black pt-1 ps-3 font-medium text-xl" type="button">Explore</button></div>
+                        </figcaption>
+                        </div><!-- img -->
+                       
+                    </div><!-- layout img  -->
+                        <div></div><!-- article and btn  -->
+                  </div><!-- class one -->
+                  
+                  <div class="h-full w-[50%]">
+                    <div class="h-full w-full ">
+                        <div class="h-full w-full relative flex justify-end">
+                            <img class="h-full w-full object-fill" src="https://weartesters.com/uploads/2023/12/nike-lebron-witness-8-cushioning.png" alt="">
+                            <figcaption class="absolute h-[25%]  bottom-[50px] w-[92%]">
+                            <p class="text-white text-xl capitalize">max cushioning for the Ultimate ride</p>
+                            <h1 class="text-white text-3xl mt-1 capitalize">vomore 18</h1>
+                            <div class="w-[9.5%] mt-6 rounded-full h-[27%] hover:bg-gray-200 duration-200 bg-white"><button class="text-black pt-1 ps-3 font-medium text-xl" type="button">Shop</button></div>
+                        </figcaption>
+                        </div><!-- img -->
+                       
+                    </div><!-- layout img  -->
+                  </div>
+                </div><!-- layout put img and article  -->
+                <div class="w-full h-[585px] flex">
+                    <div class="w-[50%] h-full">
+                      <div class="h-full w-full ">
+                          <div class="h-full w-full relative flex justify-end">
+                              <img class="h-full w-full object-cover" src="https://static.nike.com/a/images/f_auto/dpr_3.0,cs_srgb/h_363,c_limit/de400718-f115-4302-8a27-ac5b221e1c78/how-long-should-it-take-to-walk-a-mile.jpg" alt="">
+                              <figcaption class="absolute h-[25%]  bottom-[50px] w-[92%]">
+                              <p class="text-white text-xl capitalize">tailored for All-day confort</p>
+                              <h1 class="text-white text-3xl mt-1 capitalize">Nike 24.7 collection</h1>
+                              <div class="w-[9.5%] mt-6 rounded-full h-[27%] hover:bg-gray-200 duration-200 bg-white"><button class="text-black pt-1 ps-3 font-medium text-xl" type="button">shop</button></div>
+                          </figcaption>
+                          </div><!-- img -->
+                         
+                      </div><!-- layout img  -->
+                          <div></div><!-- article and btn  -->
+                    </div><!-- class one -->
+                    
+                    <div class="h-full w-[50%]">
+                      <div class="h-full w-full ">
+                          <div class="h-full w-full relative flex justify-end">
+                              <img class="h-full w-full object-cover" src="https://imageio.forbes.com/specials-images/imageserve/5e3b568da854780006b08d61/basketball-uniform/960x0.jpg?height=1044&width=711&fit=bounds" alt="">
+                              <figcaption class="absolute h-[25%]  bottom-[50px] w-[92%]">
+                              <p class="text-white text-xl capitalize">ace bailey & Dylan harper</p>
+                              <h1 class="text-white text-3xl mt-1 capitalize">Style by college basketball's best</h1>
+                              <div class="w-[9.5%] mt-6 rounded-full h-[27%] hover:bg-gray-200 duration-200 bg-white"><button class="text-black pt-1 ps-3 font-medium text-xl" type="button">shop</button></div>
+                          </figcaption>
+                          </div><!-- img -->
+                         
+                      </div><!-- layout img  -->
+                    </div>
+                </div><!-- layout put img and article  -->
+            </div>
+        </section><!-- main four img  -->
+        
+        <section class="h-[278px] w-full">
+                    <div data-aos="fade-up"data-aos-anchor-placement="top-bottom">
+                        <div class="w-full h-full bg-white flex-col justify-items-center pt-9">
+                            <p class="capitalize font-bold text-xl">Just in</p>
+                            <h1 class="uppercase text-7xl font-bold">air max dn8</h1>
+                            <p class="capitalize pt-2 text-lg">exploration 1 of 8:Kobbie mainoo by Gabriel moses</p>
+                            <div class="w-[4.5%] mt-6 h-[18%] rounded-full hover:bg-gray-500 bg-black"><button class="font-bold text-white ps-3 py-2 text-xl" type="button">Shop</button></div>
+                        </div>
+                    </div>
+        </section><!-- main article  -->
+
+        <section class="h-[820px] bg-black w-full">
+            <img class="h-full w-full object-cover" src="https://images.unsplash.com/opengraph/1x1.png?mark=https%3A%2F%2Fimages.unsplash.com%2Fopengraph%2Flogo.png&mark-w=64&mark-align=top%2Cleft&mark-pad=50&h=630&w=1200&blend=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1606107557195-0e29a4b5b4aa%3Fcrop%3Dfaces%252Cedges%26h%3D630%26w%3D1200%26blend%3D000000%26blend-mode%3Dnormal%26blend-alpha%3D10%26mark-w%3D750%26mark-align%3Dmiddle%252Ccenter%26mark%3Dhttps%253A%252F%252Fimages.unsplash.com%252Fopengraph%252Fsearch-input.png%253Fw%253D750%2526h%253D84%2526txt%253Dnike%252Bshoe%2526txt-pad%253D80%2526txt-align%253Dmiddle%25252Cleft%2526txt-color%253D%252523000000%2526txt-size%253D40%2526txt-width%253D660%2526txt-clip%253Dellipsis%2526auto%253Dformat%2526fit%253Dcrop%2526q%253D60%26auto%3Dformat%26fit%3Dcrop%26q%3D60%26ixid%3DM3wxMjA3fDB8MXxzZWFyY2h8Mnx8bmlrZSUyMHNob2V8ZW58MHx8fHwxNzQxNzUwNTI1fDA%26ixlib%3Drb-4.0.3&blend-w=1&auto=format&fit=crop&q=60" alt="">
+        </section><!-- main big img  -->
+        <section class="h-[93%]  w-full">
+            <div class="w-full h-[20%] text-black font-bold text-6xl ps-16 pt-9 bg-red-50 flex items-center">
+                <h1 class="uppercase">shoes by classics</h1>
+            </div>
+            <div class="w-full h-[300px] flex justify-between ">
+                <div class="h-full w-[205px] "><img class="h-full hover:translate-y-[-5px] duration-200 shadow-neutral-600 w-full object-cover" src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9909210d-48ba-459e-96f4-faab32a41ce7/WMNS+AIR+JORDAN+1+LOW.png" alt=""></div><!-- img 7 -->
+                <div class="h-full w-[205px] "><img class="h-full w-full object-cover hover:translate-y-[-5px] duration-200 " src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/unltb0ra1tombltgm6xe/JORDAN+6+RINGS.png" alt=""></div><!-- img 7 -->
+                <div class="h-full w-[205px] "><img class="h-full w-full object-cover hover:translate-y-[-5px] duration-200" src="https://media.jdsports.com/i/jdsports/FQ8138_103_P1?$default$&w=671&&h=671&bg=rgb(237,237,237)" alt=""></div><!-- img 7 -->
+                <div class="h-full w-[205px] "><img class="h-full w-full object-cover hover:translate-y-[-5px] duration-200" src="https://www.asphaltgold.com/cdn/shop/files/GyblT51lCPhsWX0TZheq_553560-092-Nike-Air-Jordan-1-Low-GS-Black-White-Medium-Olive-os-1_768x768.jpg?v=1730991094" alt=""></div><!-- img 7 -->
+                <div class="h-full w-[205px] "><img class="h-full w-full object-cover hover:translate-y-[-5px] duration-200" src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4bf92bd1-7d40-466b-9629-9fb36ce988c6/AIR+JORDAN+1+MID+%28GS%29.png" alt=""></div><!-- img 7 -->
+                <div class="h-full w-[205px] "><img class="h-full w-full object-cover hover:translate-y-[-5px] duration-200" src="https://www.ekinsport.com/media/catalog/product/c/t/ct8529-004_chaussures-nike-air-jordan-6-retro-noir-pour-homme-ct8529-004_01_1.jpg" alt=""></div><!-- img 7 -->
+                <div class="h-full w-[205px] "><img class="h-full w-full object-cover hover:translate-y-[-5px] duration-200" src="https://img01.ztat.net/article/spp-media-p1/a1ebf72e8afc48a58f0dc0ce3c37db37/1deb750dd654415e973d1742aed8842d.jpg?imwidth=1800&filter=packshot" alt=""></div><!-- img 7 -->
+            </div><!-- layout img  -->
+            <div class="h-[350px] w-full flex justify-center items-center">
+                <article class="w-[60%] flex-col justify-items-center h-[50%] bg-white">
+                    <div class="w-[50%]  flex justify-center h-[50%]">
+                        <svg aria-hidden="true" class="swoosh-svg" focusable="false" viewBox="0 0 24 24" role="img" width="90px" height="90px" fill="none"><path fill="currentColor" fill-rule="evenodd" d="M21 8.719L7.836 14.303C6.74 14.768 5.818 15 5.075 15c-.836 0-1.445-.295-1.819-.884-.485-.76-.273-1.982.559-3.272.494-.754 1.122-1.446 1.734-2.108-.144.234-1.415 2.349-.025 3.345.275.2.666.298 1.147.298.386 0 .829-.063 1.316-.19L21 8.719z" clip-rule="evenodd"></path></svg> 
+                    </div><!-- img  -->
+                    <div class="w-[50%] h-[50%]  flex justify-center ">
+                        <ul class="h-full w-full flex justify-around">
+                            <li class="capitalize font-medium text-lg" ><a href="#">find a store</a></li>
+                            <li class="capitalize font-medium text-lg" ><a href="#">help</a></li>
+                            <li class="capitalize font-medium text-lg" ><a href="#">join us</a></li>
+                            <li class="capitalize font-medium text-lg" ><a href="#">sign in</a></li>
+                            <li class="capitalize font-medium text-lg" ><a href="#"></a></li>
+                        </ul>
+                    </div><!-- menu  -->
+                </article>
+            </div><!-- layout article  -->
+        </section> <!-- shoescrolling -->
+        <section class="h-[40%] relative flex justify-center border-b border-gray-400 w-full">
+            <article class="h-full w-[70%] flex justify-center ">
+                <ul class="w-3/12 h-full space-y-5 flex-col justify-items-center ">
+                    <li class="capitalize font-medium text-black text-xl"><a href="#">featured</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">air force1 </a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">jornda 1</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">air max dn</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">vomero</a></li>
+                </ul>
+                <ul class="w-3/12 h-full space-y-5 flex-col justify-items-center ">
+                    <li class="capitalize font-medium text-black text-xl   "><a href="#">shoes</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">all shoes </a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">jorda shoes</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">running shoes</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">basketball shoes</a></li>
+                </ul>
+                <ul class="w-3/12 h-full space-y-5 flex-col justify-items-center ">
+                    <li class="capitalize font-medium text-black text-xl   "><a href="#">clothing</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">all clothing </a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">top & t-shirt</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">shorts</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">hoodies & pullovers</a></li>
+                </ul>
+                <ul class="w-3/12 h-full space-y-5 flex-col justify-items-center ">
+                    <li class="capitalize font-medium text-black text-xl   "><a href="#">kids</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">infant & toddler shoes</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">kids shoes</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">kids basketball shoes</a></li>
+                    <li class="capitalize font-medium text-gray-500 text-lg"><a href="#">kids running shoes</a></li>
+                </ul>
+            </article><!-- layout article  -->
+        </section><!-- article  -->
+        <section class="w-full flex-col relative justify-items-center  h-[72%]">
+            <article class="h-[75%]  flex items-center w-[93%]">
+                <ul class=" h-[80%]  space-y-4 w-[20%]">
+                    <li class="capitalize text-lg font-medium"><a href="#">recources</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium pt-6"><a href="#">gift cards</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">find a store</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">membership</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">nike journal</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">site feedback</a></li>
+                </ul>
+                <ul class=" h-[80%] space-y-4 w-[20%]">
+                    <li class="capitalize text-lg font-medium"><a href="#">help</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium pt-6"><a href="#">gift help</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium"><a href="#">Order status</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium"><a href="#">shipping and delivery</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium"><a href="#">returns</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium"><a href="#">return cancallation</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium"><a href="#">payment option</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium"><a href="#">gift card balance</a></li>
+                    <li class="capitalize text-gray-500 text-md  font-medium"><a href="#">contact us</a></li>
+                </ul>
+                <ul class=" h-[80%]  space-y-4 w-[20%]">
+                    <li class="capitalize text-lg font-medium"><a href="#">company</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium pt-6"><a href="#"></a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">about nike</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">new</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">career</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">investor</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">purpose</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">sustainability</a></li>
+                </ul>
+                <ul class=" h-[80%] space-y-4 w-[20%]">
+                    <li class="capitalize text-lg font-medium"><a href="#">promotions & discount</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium pt-6"><a href="#">military</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">student</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">teacher</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">firs responders & medical professornals</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">birthday</a></li>
+                </ul>
+            </article>
+            <article class="h-[10%] w-[93%]">
+                <ul class="h-full flex justify-between w-[75%]">
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">@2025 nike,inc all right reserved</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">guides</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">terms of sale</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">terms of use</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">nike privacy policy</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">your privacy choise</a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">CA supply chians act</a></li>
+                </ul>
+            </article>
+            <article class="absolute w-[10%] h-[10%] top-8 right-0">
+                <ul class="flex items-center w-full h-full">
+                    <li><a href="#"><svg aria-hidden="true" class="css-npy3on text-gray-500 " focusable="false" viewBox="0 0 24 24" role="img" width="20px" height="20px" fill="none"><path stroke="currentColor" stroke-miterlimit="10" stroke-width="1.5" d="M21.75 12A9.75 9.75 0 0112 21.75M21.75 12A9.75 9.75 0 0012 2.25M21.75 12c0 2.071-4.365 3.75-9.75 3.75S2.25 14.071 2.25 12m19.5 0c0-2.071-4.365-3.75-9.75-3.75S2.25 9.929 2.25 12M12 21.75A9.75 9.75 0 012.25 12M12 21.75c2.9 0 5.25-4.365 5.25-9.75S14.9 2.25 12 2.25m0 19.5c-2.9 0-5.25-4.365-5.25-9.75S9.1 2.25 12 2.25M2.25 12A9.75 9.75 0 0112 2.25"></path></svg></a></li>
+                    <li class="capitalize text-gray-500 text-md font-medium"><a href="#">united states</a></li>
+                </ul>
+            </article>
+        </section> <!-- sc.article  -->
+    </main>
+    <!-- script  -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+      </script>
+    <!-- script  -->
+</body>
+</html>
